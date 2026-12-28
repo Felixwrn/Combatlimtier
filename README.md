@@ -1,7 +1,7 @@
-## Minecraft 26.3
+## Minecraft 26.4
 
-Build with JDK 25 and `mvn clean verify`. The plugin targets Paper 26.3
-(API `26.3.build.200-stable`).
+Build with JDK 25 and `mvn clean verify`. The plugin targets Paper 26.4
+(API `26.4.build.71-alpha`).
 
 The legacy GUI and duel helpers compile against the current configuration API.
 The existing entry point registers the item/potion listener; command handlers
